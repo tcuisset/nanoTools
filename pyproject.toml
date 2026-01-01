@@ -1,0 +1,62 @@
+
+[build-system]
+build-backend = "setuptools.build_meta"
+requires = ["setuptools>=61.0", "wheel>=0.37.1"]
+
+
+[project]
+# https://packaging.python.org/en/latest/specifications/declaring-project-metadata/
+name = "nanoTools"
+version = "0.0.1"
+description = "Tools to read NanoAOD using Awkward arrays & co"
+readme = "README.md"
+requires-python = ">=3,<4.0"
+# "LICENSE" is name of the license file, which must be in root of project folder
+#license = {file = "LICENSE"}
+authors = [
+    {name = "Théo Cuisset", email = "theo.cuisset@polytechnique.edu"},
+]
+keywords = ["CMS", "NanoAOD"]
+
+classifiers = [
+        'Development Status :: 1 - Planning',
+        'Intended Audience :: Science/Research',
+        'Operating System :: POSIX :: Linux',      
+        'Programming Language :: Python :: 3',
+]
+
+# Required dependencies for install/usage of your package or application
+# If you don't have any dependencies, leave this section empty
+# Format for dependency strings: https://peps.python.org/pep-0508/
+dependencies = [
+    # ... put stuff here ...
+]
+
+[project.urls]
+
+"Homepage" = "https://github.com/tcuisset/nanoTools"
+
+# Development dependencies
+# pip install -e .[lint,test,exe]
+# pip install -e .[dev]
+#[project.optional-dependencies]
+
+
+[tool.setuptools]
+# https://setuptools.pypa.io/en/latest/userguide/pyproject_config.html
+platforms = ["Linux"]
+include-package-data = true
+zip-safe = true  # This just means it's safe to zip up the bdist
+
+# Non-code data that should be included in the package source code
+# https://setuptools.pypa.io/en/latest/userguide/datafiles.html
+#[tool.setuptools.package-data]
+#acme = ["*.xml"]
+
+# Python modules and packages that are included in the
+# distribution package (and therefore become importable)
+#[tool.setuptools.packages.find]
+#exclude = ["tests", "tests.*", "examples"]
+
+
+

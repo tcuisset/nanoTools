@@ -1,0 +1,8 @@
+__pycache__/
+*.so
+*.egg-info/
+MANIFEST
+.ipynb_checkpoints
+.env
+.envrc
+.venv
